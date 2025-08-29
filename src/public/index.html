@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Conversor de Moedas</title>
+    <link rel="stylesheet" href="/style.css" />
+</head>
+
+<body>
+    <div class="container">
+        <h1>💱 Conversor de Moedas</h1>
+
+        <section class="card">
+            <h2>🔄 Converter</h2>
+            <div class="row">
+                <input id="amount" type="number" min="0" placeholder="Valor" value="100" />
+                <div class="select"><select id="from"></select></div>
+                <div class="select"><select id="to"></select></div>
+                <button id="btnConvert">Converter</button>
+            </div>
+            <pre id="convertResult" class="result muted">Insira o valor e clique em Converter</pre>
+        </section>
+
+        <section class="card">
+            <h2>📈 Cotação</h2>
+            <div class="row">
+                <div class="select"><select id="rateFrom"></select></div>
+                <div class="select"><select id="rateTo"></select></div>
+                <button id="btnRate">Buscar Cotação</button>
+            </div>
+            <pre id="rateResult" class="result muted">Selecione as moedas e clique em Buscar</pre>
+        </section>
+    </div>
+
+    <!-- Apenas referência ao JS externo -->
+    <script src="/app.js"></script>
+</body>
+
+</html>
